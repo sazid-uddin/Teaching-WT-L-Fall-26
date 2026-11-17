@@ -20,18 +20,21 @@
 2. CSS
 3. JavaScript
 
-## Class Registry
-- [Lab 1 - Sep 27](Lab1/README.md)
-- [Theory 1 - Sep 29](Theory1/README.md)
-- [Lab 2 - Oct 4](Lab2/README.md)
-- [Theory 2 - Oct 6](Theory2/README.md)
-- [Lab 3 - Oct 11](Lab3/README.md)
-- [Theory 3 - Oct 13](Theory3/README.md)
-- [Lab 4 - Oct 18](Lab4/README.md)
+## Class Registry - Midterm
+- [Lab 1 - Sep 27](Midterm/Lab1/README.md)
+- [Theory 1 - Sep 29](Midterm/Theory1/README.md)
+- [Lab 2 - Oct 4](Midterm/Lab2/README.md)
+- [Theory 2 - Oct 6](Midterm/Theory2/README.md)
+- [Lab 3 - Oct 11](Midterm/Lab3/README.md)
+- [Theory 3 - Oct 13](Midterm/Theory3/README.md)
+- [Lab 4 - Oct 18](Midterm/Lab4/README.md)
 - Theory 4 - Oct 20 (Holiday due to Durga Puja)
 - Lab 5 - Oct 25 (Makeup scheduled for Nov 5)
-- [Theory 5 - Oct 27](Theory5/README.md)
-- [Lab 6 - Nov 1](Lab6/README.md)
+- [Theory 5 - Oct 27](Midterm/Theory5/README.md)
+- [Lab 6 - Nov 1](Midterm/Lab6/README.md)
+
+## Class Registry - Final Term
+- [Theory 1 - Nov 17](FinalTerm/Theory1/README.md)
 
 ---
 Course Slides and Materials: Check the link in the notice on AIUB Portal

@@ -20,5 +20,5 @@
         - foreach loop (will be covered in the next class)
 
 Reference 1: Theory Lecture 1 of the New content folder.
+
 Reference 2: `PHP Guide.pdf` inside the Old Content folder.
-From next class onwards, new slides will be followed.
