@@ -35,6 +35,7 @@
 
 ## Class Registry - Final Term
 - [Theory 1 - Nov 17](FinalTerm/Theory1/README.md)
+- [Theory 2 - Nov 24](FinalTerm/Theory2/README.md)
 
 ---
 Course Slides and Materials: Check the link in the notice on AIUB Portal
