@@ -29,13 +29,15 @@
 - [Theory 3 - Oct 13](Midterm/Theory3/README.md)
 - [Lab 4 - Oct 18](Midterm/Lab4/README.md)
 - Theory 4 - Oct 20 (Holiday due to Durga Puja)
-- Lab 5 - Oct 25 (Makeup scheduled for Nov 5)
+- Lab 5 - Oct 25 (Makeup Scheduled for Dec 03)
 - [Theory 5 - Oct 27](Midterm/Theory5/README.md)
 - [Lab 6 - Nov 1](Midterm/Lab6/README.md)
+- Theory 7 - Nov 3 (Makeup Scheduled for Nov 26)
 
 ## Class Registry - Final Term
 - [Theory 1 - Nov 17](FinalTerm/Theory1/README.md)
 - [Theory 2 - Nov 24](FinalTerm/Theory2/README.md)
+- [Makeup Theory - Nov 26](FinalTerm/MakeupTheory/README.md) | Original class was on Nov 3
 
 ---
 Course Slides and Materials: Check the link in the notice on AIUB Portal
