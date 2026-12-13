@@ -41,6 +41,7 @@
 - [Makeup Theory - Nov 26](FinalTerm/MakeupTheory/README.md) | Original class was on Nov 3
 - [Lab 2 - Nov 29](FinalTerm/Lab2/README.md)
 - [Theory 3 - Dec 1](FinalTerm/Theory3/README.md)
+- [Lab 3 - Dec 13](FinalTerm/Lab3/README.md)
 
 ---
 Course Slides and Materials: Check the link in the notice on AIUB Portal
