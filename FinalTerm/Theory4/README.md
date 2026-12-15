@@ -1,4 +1,4 @@
-### Final Term Theory 4 - Dec 13
+### Final Term Theory 4 - Dec 8
 
 #### Topics Covered:
 
